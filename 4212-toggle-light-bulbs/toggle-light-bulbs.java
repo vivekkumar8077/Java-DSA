@@ -1,5 +1,6 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        Collections.sort(bulbs);
         HashMap<Integer,Integer> map = new HashMap<>();
         List<Integer> list = new ArrayList<>();
         for(int bulb : bulbs){
